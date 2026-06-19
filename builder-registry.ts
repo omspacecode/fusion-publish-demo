@@ -4,6 +4,7 @@ import type { RegisteredComponent } from "@builder.io/sdk-react";
 import { HeroSection } from "@/components/builder/HeroSection";
 import { FeatureCard } from "@/components/builder/FeatureCard";
 import { CTABanner } from "@/components/builder/CTABanner";
+import { AnimatedBanner } from "@/components/builder/AnimatedBanner";
 
 export const REGISTERED_COMPONENTS: RegisteredComponent[] = [
   {
@@ -62,6 +63,38 @@ export const REGISTERED_COMPONENTS: RegisteredComponent[] = [
         type: "enum",
         defaultValue: "dark",
         enum: ["dark", "light"],
+      },
+    ],
+  },
+  {
+    component: AnimatedBanner,
+    name: "Animated Banner",
+    inputs: [
+      {
+        name: "headline",
+        type: "string",
+        defaultValue: "Launch beautifully with Builder",
+      },
+      {
+        name: "subtext",
+        type: "string",
+        defaultValue:
+          "A high-converting banner with lightweight JavaScript animations.",
+      },
+      {
+        name: "badgeText",
+        type: "string",
+        defaultValue: "New",
+      },
+      {
+        name: "buttonLabel",
+        type: "string",
+        defaultValue: "Start building",
+      },
+      {
+        name: "buttonUrl",
+        type: "url",
+        defaultValue: "https://www.builder.io/signup",
       },
     ],
   },
